@@ -558,7 +558,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "C:/Users/Mauro/Desktop/CESE/Bimestre_5/DCI/DCI-TP-INTEGRADOR/pcb/proyecto_dci/fabricacion/",
+      "plot": "../fabricacion/",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""
