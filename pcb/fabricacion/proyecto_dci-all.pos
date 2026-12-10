@@ -1,0 +1,41 @@
+### Footprint positions - created on 2026-12-10T15:21:48 ###
+### Printed by KiCad version 10.0.7
+## Unit = mm, Angle = deg.
+## Side : All
+# Ref     Val                  Package                                                PosX       PosY       Rot  Side
+C1        10uF/16V             C_0805_2012Metric                                   81.8750   -61.8000    0.0000  top
+C2        10uF/10V             C_0805_2012Metric                                   81.9750   -55.4000  180.0000  top
+C3        10uF/16V             C_0805_2012Metric                                   81.8750   -74.3000    0.0000  top
+C4        10uF/6.3V            C_0805_2012Metric                                   82.1750   -68.1000  180.0000  top
+C5        22uF/16V             C_1206_3216Metric                                  100.0750   -56.9000    0.0000  top
+C6        100uF/6.3V           C_1210_3225Metric                                  105.1750   -53.9000    0.0000  top
+C7        100uF/6.3V           C_1210_3225Metric                                  105.1750   -50.4000    0.0000  top
+C8        22uF/16V             C_1206_3216Metric                                  101.7750   -65.0000    0.0000  top
+C9        100nF/25V            C_0805_2012Metric                                   98.9750   -59.2000    0.0000  top
+C10       100nF/25V            C_0805_2012Metric                                   99.8750   -62.7000    0.0000  top
+C11       10uF/10V             C_0805_2012Metric                                  100.3750   -70.0000    0.0000  top
+C12       10uF/10V             C_0805_2012Metric                                   86.4750   -60.0000   90.0000  top
+C13       10uF/10V             C_0805_2012Metric                                   95.4750   -56.2000   90.0000  top
+C14       100nF/25V            C_0805_2012Metric                                   99.4750   -67.8000    0.0000  top
+C15       100nF/25V            C_0805_2012Metric                                   88.6750   -60.0000   90.0000  top
+C16       100nF/25V            C_0805_2012Metric                                   93.3750   -56.2000   90.0000  top
+C17       10uF/10V             C_0805_2012Metric                                   86.1750   -65.0000  180.0000  top
+C18       100nF/25V            C_0805_2012Metric                                   86.8750   -62.9000  180.0000  top
+FID1      Fiducial             Fiducial_1mm_Mask2mm                                79.6750   -51.3000    0.0000  top
+FID2      Fiducial             Fiducial_1mm_Mask2mm                               114.8750   -72.7000    0.0000  top
+H1        MountingHole_Pad     MountingHole_2.7mm_M2.5_Pad                         81.1750   -45.3000    0.0000  top
+H2        MountingHole_Pad     MountingHole_2.7mm_M2.5_Pad                        116.1750   -45.3000    0.0000  top
+H3        MountingHole_Pad     MountingHole_2.7mm_M2.5_Pad                        116.1750   -77.3000    0.0000  top
+J1        Conn_01x10           PinHeader_1x10_P2.54mm_Vertical                     87.7750   -78.6000   90.0000  top
+J2        Conn_01x08           PinHeader_1x08_P2.54mm_Vertical                     89.3750   -45.4000   90.0000  top
+J3        S2B-PH-SM4-TB        JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal   115.0750   -65.1000   90.0000  top
+J4        SJ-43514             CUI_SJ-43514                                       116.0750   -54.1000  180.0000  top
+JP1       SolderJumper_3_Open  SolderJumper-3_P1.3mm_Open_RoundedPad1.0x1.5mm      94.8750   -70.1000   90.0000  top
+R1        10k                  R_0805_2012Metric                                   87.8750   -71.7000    0.0000  top
+R2        10k                  R_0805_2012Metric                                   87.8750   -73.8000    0.0000  top
+R3        10k                  R_0805_2012Metric                                   88.6750   -55.2000    0.0000  top
+R4        2K2                  R_0805_2012Metric                                  106.9750   -60.9000    0.0000  top
+U1        AP2127K-3.3          SOT-23-5                                            82.0750   -58.7000    0.0000  top
+U2        AP2127K-1.8          SOT-23-5                                            82.0750   -71.2000    0.0000  top
+U3        TLV320DAC3100        QFN-32-1EP_5x5mm_P0.5mm_EP3.45x3.45mm               93.4750   -62.7000    0.0000  top
+## End

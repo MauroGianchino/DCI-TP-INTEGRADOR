@@ -7,11 +7,11 @@ Este repositorio contiene el trabajo pr√°ctico final para la asignatura de Dise√
 * Cursada: OCT-NOV-DIC 2026
 
 
-![Vista 3D de la placa](doc/img/placa_3d.png)
+![Vista 3D de la placa](doc/imagenes_pcb_3d/placa_3d.png)
 
 | Cara superior | Cara inferior |
 |---|---|
-| ![Cara superior](doc/img/placa_top.png) | ![Cara inferior](doc/img/placa_bottom.png) |
+| ![Cara superior](doc/imagenes_pcb_3d/placa_top.png) | ![Cara inferior](doc/imagenes_pcb_3d/placa_bottom.png) |
 
 
 ## Resumen del PCB ##
