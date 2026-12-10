@@ -4257,16 +4257,6 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 147.32) (xy 142.24 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0909b8cc-66e5-4565-9d32-82375ec963e2")
-	)
-	(wire
-		(pts
 			(xy 68.58 179.07) (xy 68.58 184.15)
 		)
 		(stroke
@@ -4454,16 +4444,6 @@
 			(type default)
 		)
 		(uuid "34ded1d7-25a3-44de-aec7-230608cd5ef1")
-	)
-	(wire
-		(pts
-			(xy 133.35 144.78) (xy 142.24 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "35f9238d-1fa1-47b1-989c-dfdd560c31ad")
 	)
 	(wire
 		(pts
@@ -5505,6 +5485,16 @@
 		)
 		(uuid "678b790a-53ce-48b8-a930-119647832709")
 	)
+	(label "I2C_SDA"
+		(at 246.38 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "67f2f136-44c7-4988-a604-7356e0610818")
+	)
 	(label "SPKP"
 		(at 246.38 97.79 0)
 		(effects
@@ -5544,16 +5534,6 @@
 			(justify left bottom)
 		)
 		(uuid "84f46546-9d5a-464f-941b-518c263de6d6")
-	)
-	(label "I2C_SDA"
-		(at 246.38 82.55 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "85417462-9c45-482a-9e6a-a67d168482b6")
 	)
 	(label "OUTR"
 		(at 203.2 88.9 0)
@@ -5705,6 +5685,16 @@
 		)
 		(uuid "d66c94f1-adbb-4bb6-8f0a-f4f75e161ec3")
 	)
+	(label "I2C_SCL"
+		(at 246.38 82.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d861df18-8710-4000-ba0a-4099a2af77c1")
+	)
 	(label "MICDET"
 		(at 132.08 137.16 0)
 		(effects
@@ -5724,16 +5714,6 @@
 			(justify left bottom)
 		)
 		(uuid "dbf60f29-daaa-4175-87bc-4cd9675d2eca")
-	)
-	(label "I2C_SCL"
-		(at 246.38 80.01 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e824519b-d6a9-449e-b26d-db8b314788c9")
 	)
 	(label "I2C_SCL"
 		(at 40.64 160.02 0)
@@ -10386,7 +10366,8 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
-		(at 147.32 144.78 0)
+		(at 138.43 147.32 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10396,7 +10377,7 @@
 		(dnp no)
 		(uuid "c57a8188-d94a-4218-9223-bc912663cb61")
 		(property "Reference" "J3"
-			(at 146.05 150.876 0)
+			(at 137.16 141.224 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10407,7 +10388,7 @@
 			)
 		)
 		(property "Value" "S2B-PH-SM4-TB"
-			(at 149.86 148.59 0)
+			(at 140.462 148.082 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10418,7 +10399,7 @@
 			)
 		)
 		(property "Footprint" "dci_project_footprints:JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal"
-			(at 147.32 144.78 0)
+			(at 138.43 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10429,7 +10410,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 147.32 144.78 0)
+			(at 138.43 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10440,7 +10421,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 147.32 144.78 0)
+			(at 138.43 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
