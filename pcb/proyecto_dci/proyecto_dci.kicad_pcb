@@ -8087,6 +8087,19 @@
 		(layer "Edge.Cuts")
 		(uuid "c2aea770-ab9e-4a26-a6c9-155fde9e9256")
 	)
+	(gr_text "DCI-CESE-LSE-FIUBA-2026\n"
+		(at 125.9 102.4 0)
+		(layer "F.SilkS")
+		(uuid "44e92fdb-6033-4cbf-bc52-65a5c21f1454")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.15)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
 	(gr_text "HEADPHONES"
 		(at 138.5 88.9 0)
 		(layer "F.SilkS")
@@ -8391,8 +8404,8 @@
 		)
 	)
 	(gr_text "M.A.G."
-		(at 125.4 90.1 0)
-		(layer "B.SilkS")
+		(at 108.5 108.4 0)
+		(layer "F.SilkS")
 		(uuid "c565efe2-172a-4227-9119-ca459a81a099")
 		(effects
 			(font
@@ -8400,20 +8413,7 @@
 				(thickness 0.25)
 				(bold yes)
 			)
-			(justify left bottom mirror)
-		)
-	)
-	(gr_text "DCI-CESE-LSE-FIUBA-2026\n"
-		(at 136.7 88.1 0)
-		(layer "B.SilkS")
-		(uuid "44e92fdb-6033-4cbf-bc52-65a5c21f1454")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.25)
-				(bold yes)
-			)
-			(justify left bottom mirror)
+			(justify left bottom)
 		)
 	)
 	(segment
