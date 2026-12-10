@@ -4563,7 +4563,7 @@
 		(descr "Fiducial, circular marking, 1mm bare copper, 2mm soldermask opening (Level A)")
 		(tags "fiducial")
 		(property "Reference" "FID2"
-			(at -3.3 -0.1 0)
+			(at 3.4 0.8 0)
 			(layer "F.SilkS")
 			(uuid "b532b67c-42d9-4a0f-b069-d95c475c2cc5")
 			(effects
@@ -8088,12 +8088,12 @@
 		(uuid "c2aea770-ab9e-4a26-a6c9-155fde9e9256")
 	)
 	(gr_text "DCI-CESE-LSE-FIUBA-2026\n"
-		(at 125.9 102.4 0)
+		(at 125.1 102.6 0)
 		(layer "F.SilkS")
 		(uuid "44e92fdb-6033-4cbf-bc52-65a5c21f1454")
 		(effects
 			(font
-				(size 0.6 0.6)
+				(size 0.8 0.8)
 				(thickness 0.15)
 				(bold yes)
 			)
