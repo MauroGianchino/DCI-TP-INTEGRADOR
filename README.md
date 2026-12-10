@@ -28,7 +28,7 @@ Este repositorio contiene el trabajo práctico final para la asignatura de Dise�
 - [x] Asociación de huellas y modelos 3D
 - [x] Posicionamiento
 - [x] Ruteo y DRC
-- [ ] Documentación final (notas y cotas del PCB, checklist del PCB, BOM, gerbers)
+- [x] Documentación final (notas y cotas del PCB, checklist del PCB, BOM, gerbers)
 
 
 ## Estructura del repositorio ##
